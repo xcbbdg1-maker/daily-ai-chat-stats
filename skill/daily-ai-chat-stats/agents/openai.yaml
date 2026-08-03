@@ -1,0 +1,4 @@
+interface:
+  display_name: "每日 AI 对话统计"
+  short_description: "按日周月年统计并实时显示多平台 AI 对话字数"
+  default_prompt: "使用 $daily-ai-chat-stats 统计我今天、本周、本月和本年的 AI 对话字数，并打开置顶实时小窗。"
